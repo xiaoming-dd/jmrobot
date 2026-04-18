@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+simbot:
+  # OneBot v11 组件配置
+  onebot:
+    v11:
+      bots:
+        - code: "3060817918"        # 你的机器人 QQ 号
+          url: "ws://127.0.0.1:3001" # 连接到 NapCat 开启的正向 WebSocket 地址
+          heartbeat:
+            enable: true
+            interval: 30000
