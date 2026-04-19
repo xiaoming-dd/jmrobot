@@ -140,7 +140,7 @@ public class BotListener {
 
                 // 2. 检查 Python 是否下载成功
                 if (taskFolder.listFiles() == null || taskFolder.listFiles().length == 0) {
-                    replyAsync(groupId, "❌ Python 引擎下载失败或该相册不存在，请查看后台控制台日志。");
+                    replyAsync(groupId, "❌ Python 引擎下载失败或该相册不存在。");
                     return;
                 }
 
@@ -157,7 +157,7 @@ public class BotListener {
 
                 if (success) {
                     // 4. 发送密码并直接上传至群文件
-                    replyAsync(groupId, "✅ 解析打包成功！\n🔑 解压密码：" + password + "\n🚀 正在利用官方加速节点上传至群文件，请稍候...");
+                    replyAsync(groupId, "✅ 解析打包成功！\n🔑 解压密码：" + password + "\n🚀 正在上传至群文件，请稍候...");
 
                     File zipFile = new File(zipPath);
                     uploadGroupFile(groupId, zipFile.getAbsolutePath(), zipName);
